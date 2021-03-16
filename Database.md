@@ -1,4 +1,4 @@
-# DB Connector
+# Database
 In SimpleFW, we have a Wrapper class, that wraps around the `PHP PDO` called `EntityManager`.
 
 ### Use of `EntityManager`
